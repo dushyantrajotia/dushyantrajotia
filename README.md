@@ -27,4 +27,4 @@ Previously, I interned as an AI Engineer at INFOTECHMON Pvt. Ltd. and a Data Sci
 
 ---
 
-You can learn more about me and find my projects at [dushyantrajotia.netlify.app](https://dushyantrajotia.netlify.app/), or connect with me on [LinkedIn](https://linkedin.com/in/dushyantrajotia) and [Email](mailto:dushyantrajotia@gmail.com).
+You can learn more about me and find my projects at [https://dushyantrajotia.github.io](https://dushyantrajotia.github.io), or connect with me on [LinkedIn](https://linkedin.com/in/dushyantrajotia) and [Email](mailto:dushyantrajotia@gmail.com).
